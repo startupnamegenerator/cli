@@ -1,0 +1,38 @@
+{
+  "name": "startupnamegenerator-cli",
+  "version": "0.1.0",
+  "description": "Generate startup names with an available .com, check a .com, and screen US + EU trademarks, from your terminal.",
+  "type": "module",
+  "bin": {
+    "sng": "bin/sng.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "startup",
+    "naming",
+    "startup-names",
+    "domain",
+    "trademark",
+    "cli",
+    "startup-name-generator",
+    "names",
+    "namecheck"
+  ],
+  "homepage": "https://startupnamegenerator.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/startupnamegenerator/cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/startupnamegenerator/cli/issues"
+  },
+  "license": "MIT",
+  "author": "startupnamegenerator.com"
+}
